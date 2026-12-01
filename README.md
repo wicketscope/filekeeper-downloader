@@ -35,7 +35,7 @@ A cross-platform Python script to download multiple files from [FileKeeper.net](
 2. Open **Command Prompt** or **PowerShell**.
 3. Clone this repo:
    ```cmd
-   git clone https://github.com/YOUR_USERNAME/filekeeper-downloader.git
+   git clone https://github.com/wicketscope/filekeeper-downloader.git
    cd filekeeper-downloader
    ```
 4. Run:
@@ -58,7 +58,7 @@ A cross-platform Python script to download multiple files from [FileKeeper.net](
    ```
 3. Clone repo:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/filekeeper-downloader.git
+   git clone https://github.com/wicketscope/filekeeper-downloader.git
    cd filekeeper-downloader
    ```
 4. Run:
@@ -86,7 +86,7 @@ A cross-platform Python script to download multiple files from [FileKeeper.net](
    ```
 5. Clone repo:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/filekeeper-downloader.git
+   git clone https://github.com/wicketscope/filekeeper-downloader.git
    cd filekeeper-downloader
    ```
 6. Run:
